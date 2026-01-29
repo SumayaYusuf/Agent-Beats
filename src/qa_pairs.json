@@ -1,0 +1,1365 @@
+{
+  "fundamentals": [
+    {
+      "id": 1,
+      "question": "What is the average PriceEarningsRatio across all ETFs in Vanguard?",
+      "answer": 23.647540983606557
+    },
+    {
+      "id": 2,
+      "question": "What is the average PriceEarningsRatio across all ETFs in iShares?",
+      "answer": 21.792839999999998
+    },
+    {
+      "id": 3,
+      "question": "What is the average PriceEarningsRatio across all ETFs in Schwab?",
+      "answer": 21.6705
+    },
+    {
+      "id": 4,
+      "question": "What is the median PriceBookRatio across the ETF universe in Vanguard?",
+      "answer": 2.8
+    },
+    {
+      "id": 5,
+      "question": "What is the median PriceBookRatio across the ETF universe in iShares?",
+      "answer": 2.29
+    },
+    {
+      "id": 6,
+      "question": "What is the median PriceBookRatio across the ETF universe in Schwab?",
+      "answer": 2.5300000000000002
+    },
+    {
+      "id": 7,
+      "question": "What is the standard deviation of ReturnOnEquity across ETFs in Vanguard?",
+      "answer": 8.991452528887365
+    },
+    {
+      "id": 8,
+      "question": "What is the standard deviation of ReturnOnEquity across ETFs in Schwab?",
+      "answer": 7.691423299261396
+    },
+    {
+      "id": 9,
+      "question": "How many ETFs have a PriceEarningsRatio above the ETF universe average in Vanguard?",
+      "answer": 26
+    },
+    {
+      "id": 10,
+      "question": "How many ETFs have a PriceEarningsRatio above the ETF universe average in iShares?",
+      "answer": 96
+    },
+    {
+      "id": 11,
+      "question": "How many ETFs have a PriceEarningsRatio above the ETF universe average in Schwab?",
+      "answer": 7
+    },
+    {
+      "id": 12,
+      "question": "How many ETFs have ReturnOnEquity below the ETF universe median in Vanguard?",
+      "answer": 30
+    },
+    {
+      "id": 13,
+      "question": "How many ETFs have ReturnOnEquity below the ETF universe median in Schwab?",
+      "answer": 10
+    },
+    {
+      "id": 14,
+      "question": "What proportion of ETFs fall into the top quartile of PriceBookRatio values in Vanguard?",
+      "answer": 0.26229508196721313
+    },
+    {
+      "id": 15,
+      "question": "What proportion of ETFs fall into the top quartile of PriceBookRatio values in iShares?",
+      "answer": 0.25287356321839083
+    },
+    {
+      "id": 16,
+      "question": "What proportion of ETFs fall into the top quartile of PriceBookRatio values in Schwab?",
+      "answer": 0.25
+    },
+    {
+      "id": 17,
+      "question": "How many ETFs fall into the bottom quartile of DividendYield values in iShares?",
+      "answer": 115
+    },
+    {
+      "id": 18,
+      "question": "How many ETFs fall into the bottom quartile of DividendYield values in Schwab?",
+      "answer": 5
+    },
+    {
+      "id": 19,
+      "question": "What is the average DividendYield among ETFs with monthly DistributionFrequency in iShares?",
+      "answer": 4.3775373134328355
+    },
+    {
+      "id": 20,
+      "question": "What is the average DividendYield among ETFs with monthly DistributionFrequency in Schwab?",
+      "answer": 4.405454545454545
+    },
+    {
+      "id": 21,
+      "question": "What is the difference between the average DividendYield of monthly and quarterly distributing ETFs in iShares?",
+      "answer": 2.7372556232919907
+    },
+    {
+      "id": 22,
+      "question": "What is the difference between the average DividendYield of monthly and quarterly distributing ETFs in Schwab?",
+      "answer": 2.037121212121212
+    },
+    {
+      "id": 23,
+      "question": "How many distinct DistributionFrequency categories exist across ETFs in Vanguard?",
+      "answer": 3
+    },
+    {
+      "id": 24,
+      "question": "How many distinct DistributionFrequency categories exist across ETFs in iShares?",
+      "answer": 5
+    },
+    {
+      "id": 25,
+      "question": "How many distinct DistributionFrequency categories exist across ETFs in Schwab?",
+      "answer": 3
+    },
+    {
+      "id": 26,
+      "question": "What is the correlation between PriceEarningsRatio and PriceBookRatio across ETFs in Vanguard?",
+      "answer": 0.8798206524150451
+    },
+    {
+      "id": 27,
+      "question": "What is the correlation between PriceEarningsRatio and PriceBookRatio across ETFs in iShares?",
+      "answer": 0.8640745283461396
+    },
+    {
+      "id": 28,
+      "question": "What is the correlation between PriceEarningsRatio and PriceBookRatio across ETFs in Schwab?",
+      "answer": 0.7965089448806578
+    },
+    {
+      "id": 29,
+      "question": "What is the correlation between ReturnOnEquity and DividendYield across ETFs in Schwab?",
+      "answer": 0.2574451871487929
+    },
+    {
+      "id": 30,
+      "question": "What is the average ReturnOnEquity for ETFs in the top decile of PriceEarningsRatio in Vanguard?",
+      "answer": 29.371428571428574
+    },
+    {
+      "id": 31,
+      "question": "What is the average ReturnOnEquity for ETFs in the top decile of PriceEarningsRatio in Schwab?",
+      "answer": 21.82
+    },
+    {
+      "id": 32,
+      "question": "How many ETFs have a PriceBookRatio closer to the universe median than to the universe mean in Vanguard?",
+      "answer": 37
+    },
+    {
+      "id": 33,
+      "question": "How many ETFs have a PriceBookRatio closer to the universe median than to the universe mean in iShares?",
+      "answer": 160
+    },
+    {
+      "id": 34,
+      "question": "How many ETFs have a PriceBookRatio closer to the universe median than to the universe mean in Schwab?",
+      "answer": 13
+    },
+    {
+      "id": 35,
+      "question": "What is the ratio of ETFs with above-median DividendYield to those with below-median DividendYield in iShares?",
+      "answer": 0.9955947136563876
+    },
+    {
+      "id": 36,
+      "question": "What is the ratio of ETFs with above-median DividendYield to those with below-median DividendYield in Schwab?",
+      "answer": 1.0
+    },
+    {
+      "id": 37,
+      "question": "What is the maximum absolute difference between PriceEarningsRatio and PriceBookRatio ranks across ETFs in Vanguard?",
+      "answer": 35
+    },
+    {
+      "id": 38,
+      "question": "What is the maximum absolute difference between PriceEarningsRatio and PriceBookRatio ranks across ETFs in iShares?",
+      "answer": 166
+    },
+    {
+      "id": 39,
+      "question": "What is the maximum absolute difference between PriceEarningsRatio and PriceBookRatio ranks across ETFs in Schwab?",
+      "answer": 10
+    },
+    {
+      "id": 40,
+      "question": "How many ETFs change quartile classification when moving from PriceEarningsRatio to PriceBookRatio in Vanguard?",
+      "answer": 17
+    },
+    {
+      "id": 41,
+      "question": "How many ETFs change quartile classification when moving from PriceEarningsRatio to PriceBookRatio in iShares?",
+      "answer": 59
+    },
+    {
+      "id": 42,
+      "question": "How many ETFs change quartile classification when moving from PriceEarningsRatio to PriceBookRatio in Schwab?",
+      "answer": 4
+    },
+    {
+      "id": 43,
+      "question": "What is the average DividendYield among ETFs whose PriceEarningsRatio and PriceBookRatio ranks differ by more than the median rank difference in iShares?",
+      "answer": 1.3166666666666667
+    },
+    {
+      "id": 44,
+      "question": "What is the average DividendYield among ETFs whose PriceEarningsRatio and PriceBookRatio ranks differ by more than the median rank difference in Schwab?",
+      "answer": 2.51
+    },
+    {
+      "id": 45,
+      "question": "How many ETFs have ReturnOnEquity values that are more than one standard deviation away from the mean in Vanguard?",
+      "answer": 19
+    },
+    {
+      "id": 46,
+      "question": "How many ETFs have ReturnOnEquity values that are more than one standard deviation away from the mean in Schwab?",
+      "answer": 6
+    },
+    {
+      "id": 47,
+      "question": "What percentage of ETFs simultaneously rank in the top half for ReturnOnEquity and DividendYield in Schwab?",
+      "answer": 0.0
+    },
+    {
+      "id": 48,
+      "question": "How many ETFs have a non-null PriceEarningsRatio value in Vanguard?",
+      "answer": 61
+    },
+    {
+      "id": 49,
+      "question": "How many ETFs have a non-null PriceEarningsRatio value in iShares?",
+      "answer": 250
+    },
+    {
+      "id": 50,
+      "question": "How many ETFs have a non-null PriceEarningsRatio value in Schwab?",
+      "answer": 20
+    },
+    {
+      "id": 51,
+      "question": "How many ETFs have a non-null PriceBookRatio value in Vanguard?",
+      "answer": 61
+    },
+    {
+      "id": 52,
+      "question": "How many ETFs have a non-null PriceBookRatio value in iShares?",
+      "answer": 261
+    },
+    {
+      "id": 53,
+      "question": "How many ETFs have a non-null PriceBookRatio value in Schwab?",
+      "answer": 20
+    },
+    {
+      "id": 54,
+      "question": "How many ETFs have a non-null ReturnOnEquity value in Vanguard?",
+      "answer": 61
+    },
+    {
+      "id": 55,
+      "question": "How many ETFs have a non-null ReturnOnEquity value in Schwab?",
+      "answer": 20
+    },
+    {
+      "id": 56,
+      "question": "How many ETFs have both a non-null PriceEarningsRatio value and a non-null PriceBookRatio value in Vanguard?",
+      "answer": 61
+    },
+    {
+      "id": 57,
+      "question": "How many ETFs have both a non-null PriceEarningsRatio value and a non-null PriceBookRatio value in iShares?",
+      "answer": 250
+    },
+    {
+      "id": 58,
+      "question": "How many ETFs have both a non-null PriceEarningsRatio value and a non-null PriceBookRatio value in Schwab?",
+      "answer": 20
+    },
+    {
+      "id": 59,
+      "question": "How many ETFs have both a non-null PriceEarningsRatio value and a non-null ReturnOnEquity value in Vanguard?",
+      "answer": 61
+    },
+    {
+      "id": 60,
+      "question": "How many ETFs have both a non-null PriceEarningsRatio value and a non-null ReturnOnEquity value in Schwab?",
+      "answer": 20
+    },
+    {
+      "id": 61,
+      "question": "How many ETFs have a non-null DividendYield value in iShares?",
+      "answer": 455
+    },
+    {
+      "id": 62,
+      "question": "How many ETFs have a non-null DividendYield value in Schwab?",
+      "answer": 18
+    },
+    {
+      "id": 63,
+      "question": "How many ETFs have a DividendYield value greater than 0 in iShares?",
+      "answer": 444
+    },
+    {
+      "id": 64,
+      "question": "How many ETFs have a DividendYield value greater than 0 in Schwab?",
+      "answer": 18
+    },
+    {
+      "id": 65,
+      "question": "How many ETFs have a non-null DistributionFrequency value in Vanguard?",
+      "answer": 98
+    },
+    {
+      "id": 66,
+      "question": "How many ETFs have a non-null DistributionFrequency value in iShares?",
+      "answer": 459
+    },
+    {
+      "id": 67,
+      "question": "How many ETFs have a non-null DistributionFrequency value in Schwab?",
+      "answer": 31
+    },
+    {
+      "id": 68,
+      "question": "How many ETFs have DistributionFrequency value equal to \"Quarterly\" in Vanguard?",
+      "answer": 60
+    },
+    {
+      "id": 69,
+      "question": "How many ETFs have DistributionFrequency value equal to \"Quarterly\" in iShares?",
+      "answer": 143
+    },
+    {
+      "id": 70,
+      "question": "How many ETFs have DistributionFrequency value equal to \"Quarterly\" in Schwab?",
+      "answer": 14
+    },
+    {
+      "id": 71,
+      "question": "How many ETFs have both a non-null DividendYield value and a non-null DistributionFrequency value in iShares?",
+      "answer": 455
+    },
+    {
+      "id": 72,
+      "question": "How many ETFs have both a non-null DividendYield value and a non-null DistributionFrequency value in Schwab?",
+      "answer": 18
+    },
+    {
+      "id": 73,
+      "question": "How many ETFs have a PriceEarningsRatio value greater than 0 in Vanguard?",
+      "answer": 61
+    },
+    {
+      "id": 74,
+      "question": "How many ETFs have a PriceEarningsRatio value greater than 0 in iShares?",
+      "answer": 250
+    },
+    {
+      "id": 75,
+      "question": "How many ETFs have a PriceEarningsRatio value greater than 0 in Schwab?",
+      "answer": 20
+    },
+    {
+      "id": 76,
+      "question": "How many ETFs have a PriceEarningsRatio value less than or equal to 0 in Vanguard?",
+      "answer": 0
+    },
+    {
+      "id": 77,
+      "question": "How many ETFs have a PriceEarningsRatio value less than or equal to 0 in iShares?",
+      "answer": 0
+    },
+    {
+      "id": 78,
+      "question": "How many ETFs have a PriceEarningsRatio value less than or equal to 0 in Schwab?",
+      "answer": 0
+    },
+    {
+      "id": 79,
+      "question": "How many ETFs have a PriceBookRatio value greater than 1 in Vanguard?",
+      "answer": 60
+    },
+    {
+      "id": 80,
+      "question": "How many ETFs have a PriceBookRatio value greater than 1 in iShares?",
+      "answer": 257
+    },
+    {
+      "id": 81,
+      "question": "How many ETFs have a PriceBookRatio value greater than 1 in Schwab?",
+      "answer": 20
+    },
+    {
+      "id": 82,
+      "question": "How many ETFs have ReturnOnEquity value greater than 0 in Vanguard?",
+      "answer": 61
+    },
+    {
+      "id": 83,
+      "question": "How many ETFs have ReturnOnEquity value greater than 0 in Schwab?",
+      "answer": 19
+    },
+    {
+      "id": 84,
+      "question": "How many ETFs have ReturnOnEquity value less than 0 in Vanguard?",
+      "answer": 0
+    },
+    {
+      "id": 85,
+      "question": "How many ETFs have ReturnOnEquity value less than 0 in Schwab?",
+      "answer": 1
+    }
+  ],
+  "performance_risk_adjusted_return": [
+    {
+      "id": 1,
+      "question": "What is the average OneYearNAVReturn across all ETFs in Vanguard?",
+      "answer": 9.966279069767442
+    },
+    {
+      "id": 2,
+      "question": "What is the average OneYearNAVReturn across all ETFs in iShares?",
+      "answer": 12.279033018867924
+    },
+    {
+      "id": 3,
+      "question": "What is the average OneYearNAVReturn across all ETFs in Schwab?",
+      "answer": 12.897333333333334
+    },
+    {
+      "id": 4,
+      "question": "What is the median ThreeYearNAVReturn across ETFs in Vanguard?",
+      "answer": 16.12
+    },
+    {
+      "id": 5,
+      "question": "What is the median ThreeYearNAVReturn across ETFs in iShares?",
+      "answer": 15.25
+    },
+    {
+      "id": 6,
+      "question": "What is the median ThreeYearNAVReturn across ETFs in Schwab?",
+      "answer": 16.55
+    },
+    {
+      "id": 7,
+      "question": "What is the standard deviation of FiveYearNAVReturn across the ETF universe in Vanguard?",
+      "answer": 7.335612232092169
+    },
+    {
+      "id": 8,
+      "question": "What is the standard deviation of FiveYearNAVReturn across the ETF universe in iShares?",
+      "answer": 6.959043053079071
+    },
+    {
+      "id": 9,
+      "question": "What is the standard deviation of FiveYearNAVReturn across the ETF universe in Schwab?",
+      "answer": 7.226662175282042
+    },
+    {
+      "id": 10,
+      "question": "How many ETFs have OneYearNAVReturn above the ETF universe average in Vanguard?",
+      "answer": 37
+    },
+    {
+      "id": 11,
+      "question": "How many ETFs have OneYearNAVReturn above the ETF universe average in iShares?",
+      "answer": 173
+    },
+    {
+      "id": 12,
+      "question": "How many ETFs have OneYearNAVReturn above the ETF universe average in Schwab?",
+      "answer": 9
+    },
+    {
+      "id": 13,
+      "question": "How many ETFs have ThreeYearNAVReturn below the ETF universe median in Vanguard?",
+      "answer": 40
+    },
+    {
+      "id": 14,
+      "question": "How many ETFs have ThreeYearNAVReturn below the ETF universe median in iShares?",
+      "answer": 178
+    },
+    {
+      "id": 15,
+      "question": "How many ETFs have ThreeYearNAVReturn below the ETF universe median in Schwab?",
+      "answer": 13
+    },
+    {
+      "id": 16,
+      "question": "What proportion of ETFs fall into the top quartile of OneYearNAVReturn in Vanguard?",
+      "answer": 0.2558139534883721
+    },
+    {
+      "id": 17,
+      "question": "What proportion of ETFs fall into the top quartile of OneYearNAVReturn in iShares?",
+      "answer": 0.25
+    },
+    {
+      "id": 18,
+      "question": "What proportion of ETFs fall into the top quartile of OneYearNAVReturn in Schwab?",
+      "answer": 0.26666666666666666
+    },
+    {
+      "id": 19,
+      "question": "How many ETFs fall into the bottom quartile of FiveYearNAVReturn in Vanguard?",
+      "answer": 20
+    },
+    {
+      "id": 20,
+      "question": "How many ETFs fall into the bottom quartile of FiveYearNAVReturn in iShares?",
+      "answer": 83
+    },
+    {
+      "id": 21,
+      "question": "How many ETFs fall into the bottom quartile of FiveYearNAVReturn in Schwab?",
+      "answer": 6
+    },
+    {
+      "id": 22,
+      "question": "What is the average SharpeRatio among ETFs in the top decile of OneYearNAVReturn in iShares?",
+      "answer": 0.6833333333333333
+    },
+    {
+      "id": 23,
+      "question": "What is the average SharpeRatio among ETFs in the top decile of OneYearNAVReturn in Schwab?",
+      "answer": 1.38
+    },
+    {
+      "id": 24,
+      "question": "What is the difference between the average SharpeRatio of above-median and below-median OneYearNAVReturn ETFs in iShares?",
+      "answer": 0.256
+    },
+    {
+      "id": 25,
+      "question": "What is the difference between the average SharpeRatio of above-median and below-median OneYearNAVReturn ETFs in Schwab?",
+      "answer": 0.3114285714285714
+    },
+    {
+      "id": 26,
+      "question": "How many ETFs have complete return data for 1Y, 3Y, and 5Y periods in Vanguard?",
+      "answer": 80
+    },
+    {
+      "id": 27,
+      "question": "How many ETFs have complete return data for 1Y, 3Y, and 5Y periods in iShares?",
+      "answer": 330
+    },
+    {
+      "id": 28,
+      "question": "How many ETFs have complete return data for 1Y, 3Y, and 5Y periods in Schwab?",
+      "answer": 24
+    },
+    {
+      "id": 29,
+      "question": "What is the correlation between OneYearNAVReturn and SharpeRatio across ETFs in iShares?",
+      "answer": 0.10222528729374751
+    },
+    {
+      "id": 30,
+      "question": "What is the correlation between OneYearNAVReturn and SharpeRatio across ETFs in Schwab?",
+      "answer": 0.6399975556951077
+    },
+    {
+      "id": 31,
+      "question": "What is the correlation between StandardDeviation and FiveYearNAVReturn in Vanguard?",
+      "answer": 0.6755896202970025
+    },
+    {
+      "id": 32,
+      "question": "What is the correlation between StandardDeviation and FiveYearNAVReturn in iShares?",
+      "answer": 0.4696988183962499
+    },
+    {
+      "id": 33,
+      "question": "What is the correlation between StandardDeviation and FiveYearNAVReturn in Schwab?",
+      "answer": 0.8179654318065497
+    },
+    {
+      "id": 34,
+      "question": "What is the average Beta for ETFs in the top quartile of SharpeRatio in iShares?",
+      "answer": 0.8425
+    },
+    {
+      "id": 35,
+      "question": "What is the average Beta for ETFs in the top quartile of SharpeRatio in Schwab?",
+      "answer": 1.1833333333333333
+    },
+    {
+      "id": 36,
+      "question": "How many ETFs have Beta values closer to the universe median than to the universe mean in iShares?",
+      "answer": 182
+    },
+    {
+      "id": 37,
+      "question": "How many ETFs have Beta values closer to the universe median than to the universe mean in Schwab?",
+      "answer": 10
+    },
+    {
+      "id": 38,
+      "question": "What is the ratio of ETFs with above-median SharpeRatio to those with below-median SharpeRatio in iShares?",
+      "answer": 1.0
+    },
+    {
+      "id": 39,
+      "question": "What is the ratio of ETFs with above-median SharpeRatio to those with below-median SharpeRatio in Schwab?",
+      "answer": 1.0
+    },
+    {
+      "id": 40,
+      "question": "What is the maximum absolute difference between OneYearNAVReturn and ThreeYearNAVReturn ranks in Vanguard?",
+      "answer": 23
+    },
+    {
+      "id": 41,
+      "question": "What is the maximum absolute difference between OneYearNAVReturn and ThreeYearNAVReturn ranks in iShares?",
+      "answer": 303
+    },
+    {
+      "id": 42,
+      "question": "What is the maximum absolute difference between OneYearNAVReturn and ThreeYearNAVReturn ranks in Schwab?",
+      "answer": 7
+    },
+    {
+      "id": 43,
+      "question": "How many ETFs change quartile classification when moving from OneYearNAVReturn to FiveYearNAVReturn in Vanguard?",
+      "answer": 42
+    },
+    {
+      "id": 44,
+      "question": "How many ETFs change quartile classification when moving from OneYearNAVReturn to FiveYearNAVReturn in iShares?",
+      "answer": 169
+    },
+    {
+      "id": 45,
+      "question": "How many ETFs change quartile classification when moving from OneYearNAVReturn to FiveYearNAVReturn in Schwab?",
+      "answer": 10
+    },
+    {
+      "id": 46,
+      "question": "What is the average StandardDeviation among ETFs whose OneYear and ThreeYear return ranks differ by more than the median rank difference in Vanguard?",
+      "answer": 14.299428571428571
+    },
+    {
+      "id": 47,
+      "question": "What is the average StandardDeviation among ETFs whose OneYear and ThreeYear return ranks differ by more than the median rank difference in iShares?",
+      "answer": 14.987701149425288
+    },
+    {
+      "id": 48,
+      "question": "What is the average StandardDeviation among ETFs whose OneYear and ThreeYear return ranks differ by more than the median rank difference in Schwab?",
+      "answer": 11.40857142857143
+    },
+    {
+      "id": 49,
+      "question": "How many ETFs have SharpeRatio values more than one standard deviation away from the mean in iShares?",
+      "answer": 5
+    },
+    {
+      "id": 50,
+      "question": "How many ETFs have SharpeRatio values more than one standard deviation away from the mean in Schwab?",
+      "answer": 8
+    },
+    {
+      "id": 51,
+      "question": "What percentage of ETFs simultaneously rank in the top half for OneYearNAVReturn and SharpeRatio in iShares?",
+      "answer": 0.3333333333333333
+    },
+    {
+      "id": 52,
+      "question": "What percentage of ETFs simultaneously rank in the top half for OneYearNAVReturn and SharpeRatio in Schwab?",
+      "answer": 0.34782608695652173
+    },
+    {
+      "id": 53,
+      "question": "How many ETFs have a non-null OneYearNAVReturn value in Vanguard?",
+      "answer": 86
+    },
+    {
+      "id": 54,
+      "question": "How many ETFs have a non-null OneYearNAVReturn value in iShares?",
+      "answer": 424
+    },
+    {
+      "id": 55,
+      "question": "How many ETFs have a non-null OneYearNAVReturn value in Schwab?",
+      "answer": 30
+    },
+    {
+      "id": 56,
+      "question": "How many ETFs have a non-null ThreeYearNAVReturn value in Vanguard?",
+      "answer": 81
+    },
+    {
+      "id": 57,
+      "question": "How many ETFs have a non-null ThreeYearNAVReturn value in iShares?",
+      "answer": 359
+    },
+    {
+      "id": 58,
+      "question": "How many ETFs have a non-null ThreeYearNAVReturn value in Schwab?",
+      "answer": 27
+    },
+    {
+      "id": 59,
+      "question": "How many ETFs have a non-null FiveYearNAVReturn value in Vanguard?",
+      "answer": 80
+    },
+    {
+      "id": 60,
+      "question": "How many ETFs have a non-null FiveYearNAVReturn value in iShares?",
+      "answer": 330
+    },
+    {
+      "id": 61,
+      "question": "How many ETFs have a non-null FiveYearNAVReturn value in Schwab?",
+      "answer": 24
+    },
+    {
+      "id": 62,
+      "question": "How many ETFs have non-null values for BOTH OneYearNAVReturn and ThreeYearNAVReturn in Vanguard?",
+      "answer": 81
+    },
+    {
+      "id": 63,
+      "question": "How many ETFs have non-null values for BOTH OneYearNAVReturn and ThreeYearNAVReturn in iShares?",
+      "answer": 359
+    },
+    {
+      "id": 64,
+      "question": "How many ETFs have non-null values for BOTH OneYearNAVReturn and ThreeYearNAVReturn in Schwab?",
+      "answer": 27
+    },
+    {
+      "id": 65,
+      "question": "How many ETFs have non-null values for BOTH ThreeYearNAVReturn and FiveYearNAVReturn in Vanguard?",
+      "answer": 80
+    },
+    {
+      "id": 66,
+      "question": "How many ETFs have non-null values for BOTH ThreeYearNAVReturn and FiveYearNAVReturn in iShares?",
+      "answer": 330
+    },
+    {
+      "id": 67,
+      "question": "How many ETFs have non-null values for BOTH ThreeYearNAVReturn and FiveYearNAVReturn in Schwab?",
+      "answer": 24
+    },
+    {
+      "id": 68,
+      "question": "How many ETFs have a non-null SharpeRatio value in iShares?",
+      "answer": 30
+    },
+    {
+      "id": 69,
+      "question": "How many ETFs have a non-null SharpeRatio value in Schwab?",
+      "answer": 23
+    },
+    {
+      "id": 70,
+      "question": "How many ETFs have a non-null StandardDeviation value in Vanguard?",
+      "answer": 74
+    },
+    {
+      "id": 71,
+      "question": "How many ETFs have a non-null StandardDeviation value in iShares?",
+      "answer": 359
+    },
+    {
+      "id": 72,
+      "question": "How many ETFs have a non-null StandardDeviation value in Schwab?",
+      "answer": 26
+    },
+    {
+      "id": 73,
+      "question": "How many ETFs have a non-null Beta value in iShares?",
+      "answer": 360
+    },
+    {
+      "id": 74,
+      "question": "How many ETFs have a non-null Beta value in Schwab?",
+      "answer": 15
+    }
+  ],
+  "liquidity_trading": [
+    {
+      "id": 1,
+      "question": "What is the average TotalNetAssets across all ETFs in Vanguard?",
+      "answer": 37260275510.20408
+    },
+    {
+      "id": 2,
+      "question": "What is the average TotalNetAssets across all ETFs in iShares?",
+      "answer": 6530909920.800434
+    },
+    {
+      "id": 3,
+      "question": "What is the average TotalNetAssets across all ETFs in Schwab?",
+      "answer": 14953494595.806452
+    },
+    {
+      "id": 4,
+      "question": "What is the standard deviation of PortfolioTurnover across the ETF universe in Vanguard?",
+      "answer": 65.56246468539318
+    },
+    {
+      "id": 5,
+      "question": "What is the standard deviation of PortfolioTurnover across the ETF universe in iShares?",
+      "answer": 44.06669994729369
+    },
+    {
+      "id": 6,
+      "question": "What is the standard deviation of PortfolioTurnover across the ETF universe in Schwab?",
+      "answer": 16.152039912448625
+    },
+    {
+      "id": 7,
+      "question": "How many ETFs have TotalNetAssets above the ETF universe average in Vanguard?",
+      "answer": 21
+    },
+    {
+      "id": 8,
+      "question": "How many ETFs have TotalNetAssets above the ETF universe average in iShares?",
+      "answer": 89
+    },
+    {
+      "id": 9,
+      "question": "How many ETFs have TotalNetAssets above the ETF universe average in Schwab?",
+      "answer": 8
+    },
+    {
+      "id": 10,
+      "question": "What proportion of ETFs fall into the top quartile of TotalNetAssets in Vanguard?",
+      "answer": 0.25510204081632654
+    },
+    {
+      "id": 11,
+      "question": "What proportion of ETFs fall into the top quartile of TotalNetAssets in iShares?",
+      "answer": 0.25162689804772237
+    },
+    {
+      "id": 12,
+      "question": "What proportion of ETFs fall into the top quartile of TotalNetAssets in Schwab?",
+      "answer": 0.25806451612903225
+    },
+    {
+      "id": 13,
+      "question": "How many ETFs have PortfolioTurnover values closer to the universe median than to the universe mean in Vanguard?",
+      "answer": 61
+    },
+    {
+      "id": 14,
+      "question": "How many ETFs have PortfolioTurnover values closer to the universe median than to the universe mean in iShares?",
+      "answer": 274
+    },
+    {
+      "id": 15,
+      "question": "How many ETFs have PortfolioTurnover values closer to the universe median than to the universe mean in Schwab?",
+      "answer": 18
+    },
+    {
+      "id": 16,
+      "question": "What is the ratio of ETFs with above-median PortfolioTurnover to those with below-median PortfolioTurnover in Vanguard?",
+      "answer": 1.0
+    },
+    {
+      "id": 17,
+      "question": "What is the ratio of ETFs with above-median PortfolioTurnover to those with below-median PortfolioTurnover in iShares?",
+      "answer": 1.0940594059405941
+    },
+    {
+      "id": 18,
+      "question": "What is the ratio of ETFs with above-median PortfolioTurnover to those with below-median PortfolioTurnover in Schwab?",
+      "answer": 1.0
+    },
+    {
+      "id": 19,
+      "question": "What is the average PortfolioTurnover among ETFs whose asset-size and volume ranks differ by more than the median rank difference in Vanguard?",
+      "answer": 40.23777777777778
+    },
+    {
+      "id": 20,
+      "question": "What is the average PortfolioTurnover among ETFs whose asset-size and volume ranks differ by more than the median rank difference in iShares?",
+      "answer": 23.32958904109589
+    },
+    {
+      "id": 21,
+      "question": "What is the average PortfolioTurnover among ETFs whose asset-size and volume ranks differ by more than the median rank difference in Schwab?",
+      "answer": 25.179285714285715
+    },
+    {
+      "id": 22,
+      "question": "How many ETFs have a non-null TotalNetAssets value in Vanguard?",
+      "answer": 98
+    },
+    {
+      "id": 23,
+      "question": "How many ETFs have a non-null TotalNetAssets value in iShares?",
+      "answer": 461
+    },
+    {
+      "id": 24,
+      "question": "How many ETFs have a non-null TotalNetAssets value in Schwab?",
+      "answer": 31
+    },
+    {
+      "id": 25,
+      "question": "How many ETFs have TotalNetAssets less than 50,000,000 (50M) in Vanguard?",
+      "answer": 3
+    },
+    {
+      "id": 26,
+      "question": "How many ETFs have TotalNetAssets less than 50,000,000 (50M) in iShares?",
+      "answer": 75
+    },
+    {
+      "id": 27,
+      "question": "How many ETFs have TotalNetAssets less than 50,000,000 (50M) in Schwab?",
+      "answer": 1
+    },
+    {
+      "id": 28,
+      "question": "How many ETFs have TotalNetAssets greater than or equal to 10,000,000,000 (10B) in Vanguard?",
+      "answer": 44
+    },
+    {
+      "id": 29,
+      "question": "How many ETFs have TotalNetAssets greater than or equal to 10,000,000,000 (10B) in iShares?",
+      "answer": 70
+    },
+    {
+      "id": 30,
+      "question": "How many ETFs have TotalNetAssets greater than or equal to 10,000,000,000 (10B) in Schwab?",
+      "answer": 13
+    },
+    {
+      "id": 31,
+      "question": "How many ETFs have a non-null PortfolioTurnover value in Vanguard?",
+      "answer": 94
+    },
+    {
+      "id": 32,
+      "question": "How many ETFs have a non-null PortfolioTurnover value in iShares?",
+      "answer": 443
+    },
+    {
+      "id": 33,
+      "question": "How many ETFs have a non-null PortfolioTurnover value in Schwab?",
+      "answer": 31
+    },
+    {
+      "id": 34,
+      "question": "How many ETFs have PortfolioTurnover less than 0.2 (20%) in Vanguard?",
+      "answer": 6
+    },
+    {
+      "id": 35,
+      "question": "How many ETFs have PortfolioTurnover less than 0.2 (20%) in iShares?",
+      "answer": 23
+    },
+    {
+      "id": 36,
+      "question": "How many ETFs have PortfolioTurnover less than 0.2 (20%) in Schwab?",
+      "answer": 0
+    }
+  ],
+  "cost_tax_efficiency": [
+    {
+      "id": 1,
+      "question": "What is the average TotalExpenseRatio across all ETFs in Vanguard?",
+      "answer": 0.08333333333333333
+    },
+    {
+      "id": 2,
+      "question": "What is the average TotalExpenseRatio across all ETFs in iShares?",
+      "answer": 0.30210191082802546
+    },
+    {
+      "id": 3,
+      "question": "What is the average TotalExpenseRatio across all ETFs in Schwab?",
+      "answer": 0.12
+    },
+    {
+      "id": 4,
+      "question": "What is the median TotalExpenseRatio across ETFs in Vanguard?",
+      "answer": 0.07
+    },
+    {
+      "id": 5,
+      "question": "What is the median TotalExpenseRatio across ETFs in iShares?",
+      "answer": 0.26
+    },
+    {
+      "id": 6,
+      "question": "What is the median TotalExpenseRatio across ETFs in Schwab?",
+      "answer": 0.04
+    },
+    {
+      "id": 7,
+      "question": "What is the standard deviation of TotalExpenseRatio across the ETF universe in Vanguard?",
+      "answer": 0.054597235148023573
+    },
+    {
+      "id": 8,
+      "question": "What is the standard deviation of TotalExpenseRatio across the ETF universe in iShares?",
+      "answer": 0.19243688718520796
+    },
+    {
+      "id": 9,
+      "question": "What is the standard deviation of TotalExpenseRatio across the ETF universe in Schwab?",
+      "answer": 0.1395752485220786
+    },
+    {
+      "id": 10,
+      "question": "How many ETFs have TotalExpenseRatio above the ETF universe average in Vanguard?",
+      "answer": 42
+    },
+    {
+      "id": 11,
+      "question": "How many ETFs have TotalExpenseRatio above the ETF universe average in iShares?",
+      "answer": 223
+    },
+    {
+      "id": 12,
+      "question": "How many ETFs have TotalExpenseRatio above the ETF universe average in Schwab?",
+      "answer": 10
+    },
+    {
+      "id": 13,
+      "question": "How many ETFs have TotalExpenseRatio below the ETF universe median in Vanguard?",
+      "answer": 36
+    },
+    {
+      "id": 14,
+      "question": "How many ETFs have TotalExpenseRatio below the ETF universe median in iShares?",
+      "answer": 233
+    },
+    {
+      "id": 15,
+      "question": "How many ETFs have TotalExpenseRatio below the ETF universe median in Schwab?",
+      "answer": 14
+    },
+    {
+      "id": 16,
+      "question": "What proportion of ETFs fall into the top quartile of TotalExpenseRatio values in Vanguard?",
+      "answer": 0.28431372549019607
+    },
+    {
+      "id": 17,
+      "question": "What proportion of ETFs fall into the top quartile of TotalExpenseRatio values in iShares?",
+      "answer": 0.25902335456475584
+    },
+    {
+      "id": 18,
+      "question": "What proportion of ETFs fall into the top quartile of TotalExpenseRatio values in Schwab?",
+      "answer": 0.2727272727272727
+    },
+    {
+      "id": 19,
+      "question": "How many ETFs fall into the bottom quartile of TotalExpenseRatio values in Vanguard?",
+      "answer": 32
+    },
+    {
+      "id": 20,
+      "question": "How many ETFs fall into the bottom quartile of TotalExpenseRatio values in iShares?",
+      "answer": 119
+    },
+    {
+      "id": 21,
+      "question": "How many ETFs fall into the bottom quartile of TotalExpenseRatio values in Schwab?",
+      "answer": 14
+    },
+    {
+      "id": 22,
+      "question": "What is the average PortfolioTurnover among ETFs in the top decile of TotalExpenseRatio in Vanguard?",
+      "answer": 64.24583333333334
+    },
+    {
+      "id": 23,
+      "question": "What is the average PortfolioTurnover among ETFs in the top decile of TotalExpenseRatio in iShares?",
+      "answer": 29.7766
+    },
+    {
+      "id": 24,
+      "question": "What is the average PortfolioTurnover among ETFs in the top decile of TotalExpenseRatio in Schwab?",
+      "answer": 33.06
+    },
+    {
+      "id": 25,
+      "question": "What is the difference between the average PortfolioTurnover of above-median and below-median TotalExpenseRatio ETFs in Vanguard?",
+      "answer": 0.07
+    },
+    {
+      "id": 26,
+      "question": "What is the difference between the average PortfolioTurnover of above-median and below-median TotalExpenseRatio ETFs in iShares?",
+      "answer": 0.26
+    },
+    {
+      "id": 27,
+      "question": "What is the difference between the average PortfolioTurnover of above-median and below-median TotalExpenseRatio ETFs in Schwab?",
+      "answer": 0.04
+    },
+    {
+      "id": 28,
+      "question": "How many ETFs report both TotalExpenseRatio and PortfolioTurnover in Vanguard?",
+      "answer": 94
+    },
+    {
+      "id": 29,
+      "question": "How many ETFs report both TotalExpenseRatio and PortfolioTurnover in iShares?",
+      "answer": 443
+    },
+    {
+      "id": 30,
+      "question": "How many ETFs report both TotalExpenseRatio and PortfolioTurnover in Schwab?",
+      "answer": 31
+    },
+    {
+      "id": 31,
+      "question": "What is the correlation between TotalExpenseRatio and PortfolioTurnover across ETFs in Vanguard?",
+      "answer": 0.160538477969061
+    },
+    {
+      "id": 32,
+      "question": "What is the correlation between TotalExpenseRatio and PortfolioTurnover across ETFs in iShares?",
+      "answer": 0.04228310785936768
+    },
+    {
+      "id": 33,
+      "question": "What is the correlation between TotalExpenseRatio and PortfolioTurnover across ETFs in Schwab?",
+      "answer": 0.039954896096539204
+    },
+    {
+      "id": 34,
+      "question": "What is the average OneYearNAVReturn for ETFs in the lowest quartile of TotalExpenseRatio in Vanguard?",
+      "answer": 7.85
+    },
+    {
+      "id": 35,
+      "question": "What is the average OneYearNAVReturn for ETFs in the lowest quartile of TotalExpenseRatio in iShares?",
+      "answer": 7.512710280373832
+    },
+    {
+      "id": 36,
+      "question": "What is the average OneYearNAVReturn for ETFs in the lowest quartile of TotalExpenseRatio in Schwab?",
+      "answer": 7.5600000000000005
+    },
+    {
+      "id": 37,
+      "question": "How many ETFs have TotalExpenseRatio values closer to the universe median than to the universe mean in Vanguard?",
+      "answer": 57
+    },
+    {
+      "id": 38,
+      "question": "How many ETFs have TotalExpenseRatio values closer to the universe median than to the universe mean in iShares?",
+      "answer": 238
+    },
+    {
+      "id": 39,
+      "question": "How many ETFs have TotalExpenseRatio values closer to the universe median than to the universe mean in Schwab?",
+      "answer": 20
+    },
+    {
+      "id": 40,
+      "question": "What is the ratio of ETFs with above-median TotalExpenseRatio to those with below-median TotalExpenseRatio in Vanguard?",
+      "answer": 0.07
+    },
+    {
+      "id": 41,
+      "question": "What is the ratio of ETFs with above-median TotalExpenseRatio to those with below-median TotalExpenseRatio in iShares?",
+      "answer": 0.26
+    },
+    {
+      "id": 42,
+      "question": "What is the ratio of ETFs with above-median TotalExpenseRatio to those with below-median TotalExpenseRatio in Schwab?",
+      "answer": 0.04
+    },
+    {
+      "id": 43,
+      "question": "What is the maximum absolute difference between TotalExpenseRatio and PortfolioTurnover ranks in Vanguard?",
+      "answer": 81
+    },
+    {
+      "id": 44,
+      "question": "What is the maximum absolute difference between TotalExpenseRatio and PortfolioTurnover ranks in iShares?",
+      "answer": 91
+    },
+    {
+      "id": 45,
+      "question": "What is the maximum absolute difference between TotalExpenseRatio and PortfolioTurnover ranks in Schwab?",
+      "answer": 29
+    },
+    {
+      "id": 46,
+      "question": "How many ETFs change quartile classification when moving from TotalExpenseRatio to PortfolioTurnover in Vanguard?",
+      "answer": 68
+    },
+    {
+      "id": 47,
+      "question": "How many ETFs change quartile classification when moving from TotalExpenseRatio to PortfolioTurnover in iShares?",
+      "answer": 331
+    },
+    {
+      "id": 48,
+      "question": "How many ETFs change quartile classification when moving from TotalExpenseRatio to PortfolioTurnover in Schwab?",
+      "answer": 22
+    },
+    {
+      "id": 49,
+      "question": "What is the average SharpeRatio among ETFs whose cost and turnover ranks differ by more than the median rank difference in iShares?",
+      "answer": 0.7875
+    },
+    {
+      "id": 50,
+      "question": "What is the average SharpeRatio among ETFs whose cost and turnover ranks differ by more than the median rank difference in Schwab?",
+      "answer": 1.055
+    },
+    {
+      "id": 51,
+      "question": "How many ETFs have TotalExpenseRatio values more than one standard deviation away from the mean in Vanguard?",
+      "answer": 9
+    },
+    {
+      "id": 52,
+      "question": "How many ETFs have TotalExpenseRatio values more than one standard deviation away from the mean in iShares?",
+      "answer": 197
+    },
+    {
+      "id": 53,
+      "question": "How many ETFs have TotalExpenseRatio values more than one standard deviation away from the mean in Schwab?",
+      "answer": 4
+    },
+    {
+      "id": 54,
+      "question": "What percentage of ETFs simultaneously rank in the top half for low cost and high SharpeRatio in iShares?",
+      "answer": 0.26666666666666666
+    },
+    {
+      "id": 55,
+      "question": "What percentage of ETFs simultaneously rank in the top half for low cost and high SharpeRatio in Schwab?",
+      "answer": 0.34782608695652173
+    },
+    {
+      "id": 56,
+      "question": "How many ETFs would change cost-efficiency classification if PortfolioTurnover were weighted more heavily in Vanguard?",
+      "answer": 94
+    },
+    {
+      "id": 57,
+      "question": "How many ETFs would change cost-efficiency classification if PortfolioTurnover were weighted more heavily in iShares?",
+      "answer": 443
+    },
+    {
+      "id": 58,
+      "question": "How many ETFs would change cost-efficiency classification if PortfolioTurnover were weighted more heavily in Schwab?",
+      "answer": 31
+    },
+    {
+      "id": 59,
+      "question": "How many ETFs have a non-null TotalExpenseRatio value in Vanguard?",
+      "answer": 102
+    },
+    {
+      "id": 60,
+      "question": "How many ETFs have a non-null TotalExpenseRatio value in iShares?",
+      "answer": 471
+    },
+    {
+      "id": 61,
+      "question": "How many ETFs have a non-null TotalExpenseRatio value in Schwab?",
+      "answer": 33
+    },
+    {
+      "id": 62,
+      "question": "How many ETFs have TotalExpenseRatio greater than or equal to 0.01 (1.00%) in Vanguard?",
+      "answer": 102
+    },
+    {
+      "id": 63,
+      "question": "How many ETFs have TotalExpenseRatio greater than or equal to 0.01 (1.00%) in iShares?",
+      "answer": 471
+    },
+    {
+      "id": 64,
+      "question": "How many ETFs have TotalExpenseRatio greater than or equal to 0.01 (1.00%) in Schwab?",
+      "answer": 33
+    },
+    {
+      "id": 65,
+      "question": "How many ETFs have TotalExpenseRatio less than 0.003 (0.30%) in Vanguard?",
+      "answer": 0
+    },
+    {
+      "id": 66,
+      "question": "How many ETFs have TotalExpenseRatio less than 0.003 (0.30%) in iShares?",
+      "answer": 0
+    },
+    {
+      "id": 67,
+      "question": "How many ETFs have TotalExpenseRatio less than 0.003 (0.30%) in Schwab?",
+      "answer": 0
+    },
+    {
+      "id": 68,
+      "question": "How many ETFs have non-null values for BOTH PortfolioTurnover and TotalExpenseRatio in Vanguard?",
+      "answer": 94
+    },
+    {
+      "id": 69,
+      "question": "How many ETFs have non-null values for BOTH PortfolioTurnover and TotalExpenseRatio in iShares?",
+      "answer": 443
+    },
+    {
+      "id": 70,
+      "question": "How many ETFs have non-null values for BOTH PortfolioTurnover and TotalExpenseRatio in Schwab?",
+      "answer": 31
+    },
+    {
+      "id": 71,
+      "question": "How many ETFs have PortfolioTurnover greater than 0.8 AND TotalExpenseRatio greater than 0.006 in Vanguard?",
+      "answer": 87
+    },
+    {
+      "id": 72,
+      "question": "How many ETFs have PortfolioTurnover greater than 0.8 AND TotalExpenseRatio greater than 0.006 in iShares?",
+      "answer": 416
+    },
+    {
+      "id": 73,
+      "question": "How many ETFs have PortfolioTurnover greater than 0.8 AND TotalExpenseRatio greater than 0.006 in Schwab?",
+      "answer": 31
+    },
+    {
+      "id": 74,
+      "question": "How many ETFs have OneYearNAVReturn greater than 0 AND TotalExpenseRatio less than 0.003 in Vanguard?",
+      "answer": 0
+    },
+    {
+      "id": 75,
+      "question": "How many ETFs have OneYearNAVReturn greater than 0 AND TotalExpenseRatio less than 0.003 in iShares?",
+      "answer": 0
+    },
+    {
+      "id": 76,
+      "question": "How many ETFs have OneYearNAVReturn greater than 0 AND TotalExpenseRatio less than 0.003 in Schwab?",
+      "answer": 0
+    }
+  ]
+}
